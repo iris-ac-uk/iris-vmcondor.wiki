@@ -47,7 +47,7 @@ install the package (RPM etc) of the current stable version.
   
 You can ignore HTCondor's instructions about editing files in 
 /etc/condor or starting daemons. Just ensure that you can run the 
-condor_version command.
+`condor_version` command.
 
 Finally, you must install the vmcondor_setup script. We recommend you install
 it in a subdirectory of your home directory:
@@ -69,11 +69,12 @@ site](https://research.cs.wisc.edu/htcondor/downloads/).
 
 Unpack the tar.gz file in your $HOME directory and add the bin 
 subdirectory of the `condor-*-stripped` directory to your $PATH. You can 
-then execute condor commands like condor_version.
+then execute condor commands like `condor_version`.
 
 Double check that the commands 
 
 ```
+condor_version
 openssl version
 curl --version
 ```
@@ -91,7 +92,7 @@ chmod +x $HOME/bin/vmcondor_setup
 ## Setting up VMCondor access
 
 With vmcondor_setup in $HOME/bin and that directory on your $PATH, 
-execute vmcondor_setup . This creates additonal symbolic links to 
+execute `vmcondor_setup`  This creates additonal symbolic links to 
 vmcondor_setup in $HOME/bin which provide you with more commands, 
 installs some configuration files in $HOME/.vmcondor, and creates your 
 unique VMCondor key in $HOME/.vmcondor/vmcondor.key
