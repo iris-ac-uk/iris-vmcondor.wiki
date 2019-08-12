@@ -37,15 +37,17 @@ If you are using a package based Linux distribution like CentOS or Debian,
 you should be able to install the openssl and curl packages if they are
 not already present. For example on CentOS:
 
-```
-yum -y install openssl curl
-```
+``` 
+yum -y install openssl curl 
+``` 
 
-To install HTCondor, please see their page for instructions, and install
-the package (RPM etc) of the current stable version:
-  https://research.cs.wisc.edu/htcondor/instructions/
-You can ignore HTCondor's instructions about editing files in /etc/condor
-or starting daemons. Just ensure that you can run the condor_version command.
+To install HTCondor, please see [their page for 
+instructions](https://research.cs.wisc.edu/htcondor/instructions/), and 
+install the package (RPM etc) of the current stable version.
+  
+You can ignore HTCondor's instructions about editing files in 
+/etc/condor or starting daemons. Just ensure that you can run the 
+condor_version command.
 
 Finally, you must install the vmcondor_setup script. We recommend you install
 it in a subdirectory of your home directory:
@@ -62,10 +64,11 @@ chmod +x $HOME/bin/vmcondor_setup
 You may be in a situation where OpenSSL and Curl are installed but not 
 HTCondor and you can't do a system installation of HTCondor yourself. In 
 this case, download the stripped tar.gz file for the stable version of 
-HTCondor from https://research.cs.wisc.edu/htcondor/downloads/ 
+HTCondor from [their 
+site](https://research.cs.wisc.edu/htcondor/downloads/).
 
 Unpack the tar.gz file in your $HOME directory and add the bin 
-subdirectory of the condor-*-stripped directory to your $PATH. You can
+subdirectory of the condor-*-stripped directory to your $PATH. You can 
 then execute condor commands like condor_version.
 
 Double check that the commands 

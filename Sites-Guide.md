@@ -21,16 +21,16 @@ OpenStack project, with their VMs backfilling unused capacity.
 ## Vcycle/OpenStack
 
 If you have OpenStack and wish more direct control over the shares and 
-backfilling policy, you can install and manage your own Vcycle instance.
-See https://www.gridpp.ac.uk/vcycle/
+backfilling policy, you can install and manage your own 
+[Vcycle](https://www.gridpp.ac.uk/vcycle/) instance.
 
 ## Vac
 
-Finally, Vac can be used to manage OpenStack-compatible VMs without running
+Finally, [Vac](https://www.gridpp.ac.uk/vac/) can be used to manage OpenStack-compatible VMs without running
 OpenStack on your hardware, with the same set of user communities' VMs as
 Vcycle, including VMCondor. Vac requires that the physical worker node
 machines are dedicated to it, but is much simpler to install and operate
-than OpenStack. See https://www.gridpp.ac.uk/vac/
+than OpenStack.
 
 ## Vcycle/Vac configuration
 
@@ -47,11 +47,11 @@ and place an X.509 host certificate and key in the vmcondor subdirectory
 of the machinetypes directory as x509cert.pem and x509key.pem (NOT in the
 files subdirectory if present).
 
-The certificate should be for a hostname in your organisation's DNS space
-such as vmcondor-vm.example.com . It is not necessary that the hostname
-is registered in DNS; just that you have authority over it and can receive
-a host certificate for it. The certificate must be from the UK eScience CA
-at RAL: http://www.ngs.ac.uk/ukca/
+The certificate should be for a hostname in your organisation's DNS 
+space such as vmcondor-vm.example.com . It is not necessary that the 
+hostname is registered in DNS; just that you have authority over it and 
+can receive a host certificate for it. The certificate must be from the 
+[UK eScience CA](http://www.ngs.ac.uk/ukca/) at RAL.
 
 Please contact vmcondor@iris.ac.uk with the full DN of this certificate 
 and your Vcycle/Vac space name so it can be enabled to receive jobs from 
