@@ -98,14 +98,16 @@ installs some configuration files in $HOME/.vmcondor, and creates your
 unique VMCondor key in $HOME/.vmcondor/vmcondor.key
 
 During this process your VMCondor username will be displayed and you
-can check it at any time with vmcondor_version (along with the versions
+can check it at any time with `vmcondor_version` (along with the versions
 of VMCondor and HTCondor which are installed.)
 
 To activate your account, send an email to vmcondor@iris.ac.uk stating
+
 - your VMCondor username
 - your preferred name
 - your home institute
 - your IRIS user community
+
 within the next 7 days.
 
 ## Submitting jobs
