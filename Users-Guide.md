@@ -108,7 +108,7 @@ To activate your account, send an email to vmcondor@iris.ac.uk stating
 - your home institute
 - your IRIS user community
 
-within the next 7 days.
+within 7 days of running vmcondor_setup.
 
 ## Submitting jobs
 
@@ -137,7 +137,7 @@ printenv
 ```
 
 Then you can run the job, check its status and then retrieve its output
-once it reaches state C ("completed") with:
+once it reaches state C ("Completed") with:
 
 ```
 vmcondor_submit example.sub
