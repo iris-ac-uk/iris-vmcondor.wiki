@@ -68,7 +68,7 @@ HTCondor from [their
 site](https://research.cs.wisc.edu/htcondor/downloads/).
 
 Unpack the tar.gz file in your $HOME directory and add the bin 
-subdirectory of the condor-*-stripped directory to your $PATH. You can 
+subdirectory of the `condor-*-stripped` directory to your $PATH. You can 
 then execute condor commands like condor_version.
 
 Double check that the commands 
