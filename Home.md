@@ -1,7 +1,7 @@
 # VMCondor - simple access to IRIS
 
-VMCondor allows users to submit HTCondor batch jobs to a pool of virtual 
-machines managed by Vcycle/OpenStack or Vac at 
+VMCondor allows users to submit HTCondor batch jobs to a common pool
+of virtual machines managed by Vcycle/OpenStack or Vac at several
 [IRIS](https://www.iris.ac.uk/) sites.
 
 The user setup script automatically assigns a VMCondor username and 

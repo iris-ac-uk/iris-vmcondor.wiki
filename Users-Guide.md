@@ -1,7 +1,7 @@
 # VMCondor Users' Guide
 
-VMCondor allows users to submit HTCondor batch jobs to a pool of virtual 
-machines managed by Vcycle/OpenStack or Vac at 
+VMCondor allows users to submit HTCondor batch jobs to a common pool of 
+virtual machines managed by Vcycle/OpenStack or Vac at several
 [IRIS](https://www.iris.ac.uk/) sites. This guide explains how to set up 
 a client machine so you can submit jobs into the pool.
 
