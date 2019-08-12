@@ -153,7 +153,7 @@ vmcondor_q -nobatch
 vmcondor_transfer_data 66
  Fetching data files...
 
-cat example.out
+cat example.stdout
  USER=cndrusr1
  TEMP=/scratch/condor/dir_6031
  ...
