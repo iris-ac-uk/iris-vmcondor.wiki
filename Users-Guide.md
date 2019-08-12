@@ -119,12 +119,12 @@ Create example.sub like this:
 
 ```
 Executable              = example.sh
-Output                  = example.out
-notification            = never
-should_transfer_files   = YES
-when_to_transfer_output = ON_EXIT
-Universe                = vanilla
-+Owner=UNDEFINED
+#Input			= example.stdin
+Output                  = example.stdout
+Error                   = example.stderr
++Owner                  = undefined
+Notification            = never
+When_To_Transfer_Output = on_exit
 Queue
 ```
 
