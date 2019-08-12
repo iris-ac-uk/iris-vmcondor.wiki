@@ -1,4 +1,4 @@
-#IRIS VMCondor Site's Guide
+# IRIS VMCondor Site's Guide
 
 VMCondor allows users to submit HTCondor batch jobs to a pool of virtual 
 machines managed by Vcycle/OpenStack or Vac at IRIS sites. This guide 
@@ -7,7 +7,7 @@ explains how sites can run VMCondor VMs to provide capacity for the pool.
 In all cases, please email vmcondor@iris.ac.uk to start the process of
 enabling your site.
 
-##OpenStack
+## OpenStack
 
 If you run OpenStack on your hardware or can allocate capacity on an 
 OpenStack service (for example, run by your institute's IT Services), 
@@ -17,13 +17,13 @@ VMs in response to observed demand for jobs. Other user communities
 (SKA, LSST, LZ, DUNE, ATLAS, ALICE, LHCb) can be supported in the same
 OpenStack project, with their VMs backfilling unused capacity.
 
-##Vcycle/OpenStack
+## Vcycle/OpenStack
 
 If you have OpenStack and wish more direct control over the shares and 
 backfilling policy, you can install and manage your own Vcycle instance.
 See https://www.gridpp.ac.uk/vcycle/
 
-##Vac
+## Vac
 
 Finally, Vac can be used to manage OpenStack-compatible VMs without running
 OpenStack on your hardware, with the same set of user communities' VMs as
@@ -31,7 +31,7 @@ Vcycle, including VMCondor. Vac requires that the physical worker node
 machines are dedicated to it, but is much simpler to install and operate
 than OpenStack. See https://www.gridpp.ac.uk/vac/
 
-##Vcycle/Vac configuration
+## Vcycle/Vac configuration
 
 In addition to the standard configuration of Vcycle or Vac, you should 
 add a section to the configuration files like this to support VMCondor:

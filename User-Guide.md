@@ -1,4 +1,4 @@
-#VMCondor User's Guide
+# VMCondor User's Guide
 
 VMCondor allows users to submit HTCondor batch jobs to a pool of virtual 
 machines managed by Vcycle/OpenStack or Vac at IRIS sites. This guide 
@@ -7,7 +7,7 @@ explains how to set up a client machine so you can submit jobs into the pool.
 Please email vmcondor@iris.ac.uk for further clarifications or in case of
 problems.
 
-##Installation with Docker 
+## Installation with Docker 
 
 If you have Docker running on your client machine, you can use the 
 irisacuk/iris-vmcondor image in Docker Hub to get started with a couple 
@@ -27,7 +27,7 @@ docker run --user user --tty --interactive \
   --workdir /home/user irisacuk/iris-vmcondor:latest /bin/bash --login
 ```
 
-##Installation from package repositories
+## Installation from package repositories
 
 The vmcondor_\* commands use the HTCondor, OpenSSL and Curl commands. 
 No daemons need to be started or configuration files edited.
@@ -56,7 +56,7 @@ curl https://vmcondor.iris.ac.uk/latest/vmcondor_setup \
 chmod +x $HOME/bin/vmcondor_setup
 ```
 
-##Installing HTCondor from a tar file
+## Installing HTCondor from a tar file
 
 You may be in a situation where OpenSSL and Curl are installed but not 
 HTCondor and you can't do a system installation of HTCondor yourself. In 
@@ -84,7 +84,7 @@ curl https://vmcondor.iris.ac.uk/latest/vmcondor_setup \
 chmod +x $HOME/bin/vmcondor_setup
 ```
 
-##Setting up VMCondor access
+## Setting up VMCondor access
 
 With vmcondor_setup in $HOME/bin and that directory on your $PATH, 
 execute vmcondor_setup . This creates additonal symbolic links to 
@@ -103,7 +103,7 @@ To activate your account, send an email to vmcondor@iris.ac.uk stating
 - your IRIS user community
 within the next 7 days.
 
-##Submitting jobs
+## Submitting jobs
 
 Once you receive a notification that your VMCondor account has been
 approved, you can try out the system with the following example.
