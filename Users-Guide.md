@@ -30,15 +30,15 @@ docker run --user user --tty --interactive \
 
 ## Installation from package repositories
 
-The vmcondor_\* commands use the HTCondor, OpenSSL and Curl commands. 
+The vmcondor_\* commands use the HTCondor and OpenSSL commands. 
 No daemons need to be started or configuration files edited.
 
 If you are using a package based Linux distribution like CentOS or Debian,
-you should be able to install the openssl and curl packages if they are
-not already present. For example on CentOS:
+you should be able to install the openssl package if it is not already 
+present. For example on CentOS:
 
 ``` 
-yum -y install openssl curl 
+yum -y install openssl 
 ``` 
 
 To install HTCondor, please see [their page for 
@@ -49,19 +49,20 @@ You can ignore HTCondor's instructions about editing files in
 /etc/condor or starting daemons. Just ensure that you can run the 
 `condor_version` command.
 
-Finally, you must install the vmcondor_setup script. We recommend you install
-it in a subdirectory of your home directory:
+Finally, you must download the vmcondor_setup script from 
+https://vmcondor.iris.ac.uk/latest/vmcondor_setup
+with curl, wget or a web browser and install it in a directory on your
+$PATH. For example:
 
 ```
 mkdir -p $HOME/bin
-curl https://vmcondor.iris.ac.uk/latest/vmcondor_setup \
-  > $HOME/bin/vmcondor_setup
+mv vmcondor_setup $HOME/bin/vmcondor_setup
 chmod +x $HOME/bin/vmcondor_setup
 ```
 
 ## Installing HTCondor from a tar file
 
-You may be in a situation where OpenSSL and Curl are installed but not 
+You may be in a situation where OpenSSL is installed but not 
 HTCondor and you can't do a system installation of HTCondor yourself. In 
 this case, download the stripped tar.gz file for the stable version of 
 HTCondor from [their 
@@ -76,16 +77,18 @@ Double check that the commands
 ```
 condor_version
 openssl version
-curl --version
 ```
 
 work, and that $HOME/bin is on your $PATH too.
 
-Then download and install the vmcondor_setup command:
+Finally, you must download the vmcondor_setup script from 
+https://vmcondor.iris.ac.uk/latest/vmcondor_setup
+with curl, wget or a web browser and install it in a directory on your
+$PATH. For example:
 
 ```
-curl https://vmcondor.iris.ac.uk/latest/vmcondor_setup \
-  > $HOME/bin/vmcondor_setup
+mkdir -p $HOME/bin
+mv vmcondor_setup $HOME/bin/vmcondor_setup
 chmod +x $HOME/bin/vmcondor_setup
 ```
 
