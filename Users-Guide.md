@@ -148,7 +148,7 @@ vmcondor_q -nobatch
  -- Schedd: vmcondor@vmcondor.iris.ac.uk : <195.194.108.226:9618?... 
   ID      OWNER            SUBMITTED     RUN_TIME ST PRI SIZE CMD
    66.0   user0026        8/11 23:37   0+00:00:01 C  0    0.0 example.sh
- Total for query: 3 jobs; 3 completed, 0 removed, 0 idle, 0 running, 0 held
+ Total for query: 1 jobs; 1 completed, 0 removed, 0 idle, 0 running, 0 held
 
 vmcondor_transfer_data 66
  Fetching data files...
