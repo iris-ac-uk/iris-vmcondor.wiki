@@ -1,4 +1,4 @@
-# VMCondor - simple access to running batch jobs on IRIS
+# VMCondor - simple access to IRIS
 
 VMCondor allows users to submit HTCondor batch jobs to a pool of virtual 
 machines managed by Vcycle/OpenStack or Vac at IRIS sites. 
