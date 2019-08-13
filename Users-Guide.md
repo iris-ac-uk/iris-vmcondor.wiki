@@ -33,7 +33,7 @@ docker run --user user --tty --interactive \
 The vmcondor_\* commands use the HTCondor, cURL, and OpenSSL commands. 
 No daemons need to be started or configuration files edited.
 
-If you are using a package based Linux distribution like CentOS or Debian,
+If you are using a package-based Linux distribution like CentOS or Debian,
 you should be able to install the openssl and curl packages if not already 
 present. For example on CentOS:
 
@@ -62,14 +62,15 @@ chmod +x $HOME/bin/vmcondor_setup
 
 ## Installing HTCondor from a tar file
 
-You may be in a situation where OpenSSL and cURL are installed but not 
+You may be in a situation where OpenSSL and cURL are installed on your
+Linux machine but not 
 HTCondor and you can't do a system installation of HTCondor yourself. In 
 this case, download the stripped tar.gz file for the stable version of 
 HTCondor from [their 
 site](https://research.cs.wisc.edu/htcondor/downloads/).
 
 Unpack the tar.gz file in your $HOME directory and add the bin 
-subdirectory of the `condor-*-stripped` directory to your $PATH. You can 
+subdirectory of the `condor-*.*.*-*-stripped` directory to your $PATH. You can 
 then execute condor commands like `condor_version`.
 
 Double check that the commands 
