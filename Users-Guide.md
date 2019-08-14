@@ -50,7 +50,7 @@ You can ignore HTCondor's instructions about editing files in
 `condor_version` command.
 
 Finally, you must download the vmcondor_setup script from 
-https://vmcondor.iris.ac.uk/latest/vmcondor_setup
+https://www.iris.ac.uk/vmcondor/vmcondor_setup
 with curl, wget or a web browser and install it in a directory on your
 $PATH. For example:
 
@@ -84,7 +84,7 @@ curl --version
 work, and that $HOME/bin is on your $PATH too.
 
 Finally, you must download the vmcondor_setup script from 
-https://vmcondor.iris.ac.uk/latest/vmcondor_setup
+https://www.iris.ac.uk/vmcondor/vmcondor_setup
 with curl, wget or a web browser and install it in a directory on your
 $PATH. For example:
 
