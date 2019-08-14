@@ -23,9 +23,9 @@ an iris-vmcondor Docker container as a non-privileged user:
 
 ```
 mkdir -p $HOME/iris-vmcondor-home
-docker run --user user --tty --interactive \
+docker run \
   --volume $HOME/iris-vmcondor-home:/home/user \
-  --workdir /home/user irisacuk/iris-vmcondor:latest /bin/bash --login
+  --tty --interactive irisacuk/iris-vmcondor:latest
 ```
 
 ## Installation from package repositories
