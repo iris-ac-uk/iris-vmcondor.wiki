@@ -10,7 +10,7 @@ problems.
 
 ## Installation for users
 
-Please see the [Users' Install Guide](Install-Guide) for recipes for
+Please see the [Install Guide](Install-Guide) for recipes for
 installing the VMCondor client with Docker, RPM, or tar files.
 
 ## Setting up VMCondor access
