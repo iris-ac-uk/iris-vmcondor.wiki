@@ -9,7 +9,7 @@ creates a key for connecting to the VMCondor server. There is no need
 for a user to request an X.509 certificate or run HTCondor daemons.
 
 See the [Users' Guide](Users-Guide), 
-[Users' Install Guide](Users-Guide), and 
+[Users' Install Guide](Install-Guide), and 
 [Sites' Guide](Sites-Guide) for 
 explanations of how to submit jobs to VMCondor and how sites can provide 
 capacity to the pool.
