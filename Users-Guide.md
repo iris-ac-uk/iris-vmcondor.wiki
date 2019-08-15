@@ -14,9 +14,11 @@ If you have Docker running on your client machine, you can use the
 irisacuk/iris-vmcondor image in Docker Hub to get started with a couple 
 of commands.
 
-It is recommended that you mount a volume from the host machine as 
-/home/user inside the container. This should make it easier to move to 
-newer versions of the image whilst retaining your own files.
+When creating a container from the image, it is recommended that you
+mount a directory from your $HOME directory on the host as /home/user
+within the container. This can contain the files you write. This should
+make it easier to move to newer versions of the image whilst retaining
+your own files.
 
 On Linux or macOS, a command like this may be used to create and enter
 an iris-vmcondor Docker container as a non-privileged user:
@@ -50,7 +52,7 @@ You can ignore HTCondor's instructions about editing files in
 `condor_version` command.
 
 Finally, you must download the vmcondor_setup script from 
-https://downloads.iris.ac.uk/vmcondor/vmcondor_setup
+https://downloads.iris.ac.uk/vmcondor/latest/vmcondor_setup
 with curl, wget or a web browser and install it in a directory on your
 $PATH. For example:
 
@@ -84,7 +86,7 @@ curl --version
 work, and that $HOME/bin is on your $PATH too.
 
 Finally, you must download the vmcondor_setup script from 
-https://downloads.iris.ac.uk/vmcondor/vmcondor_setup
+https://downloads.iris.ac.uk/vmcondor/latest/vmcondor_setup
 with curl, wget or a web browser and install it in a directory on your
 $PATH. For example:
 
