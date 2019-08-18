@@ -106,7 +106,7 @@ chmod +x $HOME/bin/vmcondor_setup
 ```
 
 When you run the vmcondor_setup command as described in the 
-Users' Guide, the scriopt will create additonal symbolic links to 
+Users' Guide, the script will create additonal symbolic links to 
 in $HOME/bin which provide you with more vmcondor_\* commands.
 
 
