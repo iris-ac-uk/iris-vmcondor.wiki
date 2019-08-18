@@ -39,7 +39,7 @@ add a section to the configuration files like this to support VMCondor:
 
 ```
 [vacuum_pipe vmcondor]
-vacuum_pipe_url = https://repo.iris.ac.uk/iris-vmcondor/vmcondor.pipe
+vacuum_pipe_url = https://repo.iris.ac.uk/vmcondor/latest/vm/vmcondor.pipe
 target_share = CHANGEME
 ```
 
