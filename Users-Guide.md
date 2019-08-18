@@ -119,13 +119,13 @@ vmcondor_submit example-MAN.sub
  1 job(s) submitted to cluster 100.
 
 vmcondor_q -nobatch
- -- Schedd: vmcondor@vmcondor.iris.ac.uk : <195.194.108.226:9618?... @ 08/18/19 08:25:42
+ -- Schedd: vmcondor@vmcondor.iris.ac.uk : <195.194.108.226:9618?...
   ID      OWNER            SUBMITTED     RUN_TIME ST PRI SIZE CMD
  ...
    99.0   user0042        8/18 08:03   0+00:00:03 C  0    0.0 example.sh
   100.0   user0042        8/18 08:19   0+00:00:11 C  0    0.0 example.sh
 
- Total for query: 17 jobs; 17 completed, 0 removed, 0 idle, 0 running, 0 held, 0 suspended              
+ Total for query: 17 jobs; 17 completed, 0 removed, 0 idle, 0 running, 0 held
 
 vmcondor_transfer_data 100
  Fetching data files...
