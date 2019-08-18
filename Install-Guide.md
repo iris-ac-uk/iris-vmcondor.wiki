@@ -54,10 +54,11 @@ You can ignore HTCondor's instructions about editing files in
 If you are using CentOS7, you can download and install the 
 vmcondor-client RPM from 
 https://downloads.iris.ac.uk/vmcondor/latest/CentOS7-RPMS/ 
-(LetsEncrypt HTTPS certificate)
+(browser-recognised HTTPS certificate)
 or
 https://repo.iris.ac.uk/vmcondor/latest/CentOS7-RPMS/ 
-(UK e-Science CA HTTPS certificate).
+(UK e-Science CA certificate). Both directories can be
+used as yum repositories.
 
 Alternatively, you can download the vmcondor_setup script from 
 https://downloads.iris.ac.uk/vmcondor/latest/vmcondor_setup
