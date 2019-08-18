@@ -41,7 +41,6 @@ Create example.sub like this:
 
 ```
 Executable              = example.sh
-#Input			= example.stdin
 Output                  = example.stdout
 Error                   = example.stderr
 +Owner                  = undefined
@@ -106,7 +105,6 @@ a +Requirements line. In this example, we send a job to Manchester:
 cat example-MAN.sub
  +Requirements           = TARGET.VMCondorSite == "UKI-NORTHGRID-MAN-HEP"
  Executable              = example.sh
- #Input	                 = example.stdin
  Output                  = example.MAN.stdout
  Error                   = example.MAN.stderr
  +Owner                  = undefined
