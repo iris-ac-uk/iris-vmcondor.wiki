@@ -93,7 +93,7 @@ To get a list of site names use the vmcondor_sitenames command:
 ```
 vmcondor_sitenames 
  CERN-PROD
- UK-CAMBRIDGE
+ UK-CAM-CUMULUS
  UKI-NORTHGRID-MAN-HEP
 ```
 
