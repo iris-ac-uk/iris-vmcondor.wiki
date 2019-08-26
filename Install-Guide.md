@@ -20,14 +20,15 @@ within the container. This can contain the files you write. This should
 make it easier to move to newer versions of the image whilst retaining
 your own files.
 
-On Linux or macOS, a command like this may be used to create and enter
+On Linux or macOS, commands like this may be used to create and enter
 an iris-vmcondor Docker container as a non-privileged user:
 
 ```
 mkdir -p $HOME/iris-vmcondor-home
-docker run \
+docker create --name vmcondor \
   --volume $HOME/iris-vmcondor-home:/home/user \
   --tty --interactive irisacuk/iris-vmcondor:latest
+docker start --attach --interactive vmcondor
 ```
 
 ## Installation from package repositories
